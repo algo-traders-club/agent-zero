@@ -1,0 +1,7 @@
+[project]
+name = "agent-zero"
+version = "0.1.0"
+description = "The simplest possible Hyperliquid trading agent — docs-first template by Algo Traders Club"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
